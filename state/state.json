@@ -3318,6 +3318,7 @@
         "ashby-perplexity-25fb9e90-e164-4a50-b35f-535572f35a30",
         "ashby-perplexity-27aa1a14-bc59-4613-a65a-38598695076f",
         "ashby-perplexity-27dd2e43-e2b0-48e8-a339-b2842b4c3298",
+        "ashby-perplexity-27fd5ab3-472e-42c8-b7b0-2526d42507a5",
         "ashby-perplexity-29625b7a-5470-463b-8446-21fac84e80b9",
         "ashby-perplexity-2a5aa5f6-596b-45c3-84db-ac0b96363f93",
         "ashby-perplexity-2be717cb-ad3e-4052-a464-79b107a70406",
@@ -3430,8 +3431,10 @@
         "ashby-perplexity-9dfec7e8-33eb-490a-af21-263602426826",
         "ashby-perplexity-9e3a4516-b893-4579-9a6a-3720658e4b6d",
         "ashby-perplexity-9e738c21-f2ab-49d7-b545-b519bb2cf8ae",
+        "ashby-perplexity-9f00b1f1-f32c-40ec-a513-bed3a3c6da8d",
         "ashby-perplexity-9f9f7f1a-df07-4b40-8e2b-bcf453af6c85",
         "ashby-perplexity-9ffca709-f4e1-40e7-81bf-270ff73c7a50",
+        "ashby-perplexity-a095d600-f2a8-456b-bfc5-a6767be0a90b",
         "ashby-perplexity-a14c4626-ed07-4151-a923-3a710fb66de2",
         "ashby-perplexity-a172ada5-1a6e-4646-8e0d-26747422af24",
         "ashby-perplexity-a19f1774-5944-4981-b446-e3e40d0dd281",
@@ -3479,6 +3482,7 @@
         "ashby-perplexity-da212c9c-3c11-4e8e-8f97-e176b4876bea",
         "ashby-perplexity-daa9120e-94ff-46e0-b4bd-4d2d290cb409",
         "ashby-perplexity-daafcaba-cc39-487a-b941-d7a407753788",
+        "ashby-perplexity-db7270c8-3eeb-45aa-b759-b65b9638c4a0",
         "ashby-perplexity-dd80ab52-34bd-42af-aa5e-6283b7e6c194",
         "ashby-perplexity-dd9c7675-1369-4320-afdb-c8caef22ce3a",
         "ashby-perplexity-e028e104-e070-4a62-85f2-ebcf982889ea",
@@ -3491,6 +3495,7 @@
         "ashby-perplexity-ea29039d-3900-43d3-a555-ff790677cbe9",
         "ashby-perplexity-ea87532c-69a0-497d-9cf3-04cc2a6c6410",
         "ashby-perplexity-ebd5d9b3-39c4-498b-85a6-2f565e001d7e",
+        "ashby-perplexity-ec527647-fa98-4a40-bd7b-531daceab188",
         "ashby-perplexity-ed4fb057-3f06-419a-8bb2-9c98f370d477",
         "ashby-perplexity-ef269656-94ef-463a-ae0e-6102ca3a94dd",
         "ashby-perplexity-f05bd47b-bed8-4f00-9d9c-026c72578e82",
@@ -8647,6 +8652,6 @@
       "fit_reason": "Core product marketing role with no stated years requirement; candidate's 3+ years of growth/campaign work, product launch experience (events, funnels), and technical fluency (Salesforce, Power BI, HTML, AI tooling) align well with the positioning, content, and launch responsibilities described."
     }
   ],
-  "last_run": "2026-11-30T01:14:05.843599+00:00",
+  "last_run": "2026-11-30T09:56:36.189842+00:00",
   "pending_notifications": []
 }
