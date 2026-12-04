@@ -985,6 +985,7 @@
         "gh-doordashusa-8400132",
         "gh-doordashusa-8402171",
         "gh-doordashusa-8402404",
+        "gh-doordashusa-8402907",
         "gh-doordashusa-8403160",
         "gh-doordashusa-8403286",
         "gh-doordashusa-8403631",
@@ -994,6 +995,7 @@
         "gh-doordashusa-8430275",
         "gh-doordashusa-8430699",
         "gh-doordashusa-8431115",
+        "gh-doordashusa-8433209",
         "gh-doordashusa-8433824",
         "gh-doordashusa-8434445",
         "gh-doordashusa-8434486",
@@ -1001,9 +1003,18 @@
         "gh-doordashusa-8437165",
         "gh-doordashusa-8438082",
         "gh-doordashusa-8438760",
+        "gh-doordashusa-8439113",
         "gh-doordashusa-8439126",
         "gh-doordashusa-8440774",
-        "gh-doordashusa-8440778"
+        "gh-doordashusa-8440778",
+        "gh-doordashusa-8441440",
+        "gh-doordashusa-8441766",
+        "gh-doordashusa-8441817",
+        "gh-doordashusa-8441869",
+        "gh-doordashusa-8443194",
+        "gh-doordashusa-8443530",
+        "gh-doordashusa-8444860",
+        "gh-doordashusa-8444929"
       ]
     },
     "hubspot": {
@@ -1443,8 +1454,11 @@
         "lever-spotify-5ddb2fa1-4494-48a9-84c0-b646da91edb8",
         "lever-spotify-5fce53f3-83dd-4b6a-9058-a2c295560966",
         "lever-spotify-600a4ac7-6ffa-4ced-8d34-253d00147aa9",
+        "lever-spotify-6178459c-f961-4a9c-95f3-d0ae7ea68662",
         "lever-spotify-638f1177-8a2b-4b43-9363-c7056b8ef929",
+        "lever-spotify-64ec24dc-f277-41b8-929d-897007d57b4a",
         "lever-spotify-64ef2493-3b1e-407a-ac07-9e95a57f6d7c",
+        "lever-spotify-654c1d8e-7dab-4463-8cba-ca0fd6dc41db",
         "lever-spotify-65d6caca-6d7c-4049-8256-a128e0e7249e",
         "lever-spotify-66184cac-4d6c-46f6-868c-bac0c184fd22",
         "lever-spotify-6a1a105a-b471-4a68-aea8-54cdb1051a21",
@@ -1526,8 +1540,10 @@
         "lever-spotify-a9d581f9-1361-4227-b230-94a0d6ffdef4",
         "lever-spotify-ab407f05-063e-4bf7-a7fc-be03b4097f14",
         "lever-spotify-abcc8b41-7553-4054-b5eb-8d3e49e00e25",
+        "lever-spotify-ac433bd4-3e8a-4718-924a-3473204933d1",
         "lever-spotify-ac7b1bb0-2300-47a4-8d9d-f80e9392bd19",
         "lever-spotify-aca5697a-a87a-415e-8d58-627bb782cce8",
+        "lever-spotify-ae1009f2-ac77-47ea-90c0-e2f88b2019b2",
         "lever-spotify-ae44a3a6-ce50-45c1-9a17-76644c0a234d",
         "lever-spotify-b12565d7-30fb-4eee-84df-9ea90da70174",
         "lever-spotify-b24fe5e5-dcb2-4238-a883-5fdb6bd404db",
@@ -1587,6 +1603,7 @@
         "lever-spotify-df72f34a-50e2-4095-907b-942c3445bbb8",
         "lever-spotify-e04833c0-9cff-4b5e-b217-91a3bcb57051",
         "lever-spotify-e06c4730-59e6-42d0-997c-1c51d863d33b",
+        "lever-spotify-e0861d42-5d26-4d5a-a946-e69bbaa3bb7d",
         "lever-spotify-e0ba7aee-1a0a-43ab-a4c0-d8856c6c2ce3",
         "lever-spotify-e2c7bbb8-f873-42c7-811f-0bd45bf452ae",
         "lever-spotify-e74bfb24-55de-4d93-b228-ae38b8fdfbea",
@@ -1596,6 +1613,7 @@
         "lever-spotify-e86f298c-7568-44c5-ba20-3568ce6d1068",
         "lever-spotify-e9fd4195-47ea-474f-8371-bde61a4e27cc",
         "lever-spotify-ea20d13d-aedc-4d02-a4aa-b6d6b1400aed",
+        "lever-spotify-ea63e888-4901-4116-b4c4-a09bf7e3a301",
         "lever-spotify-eb46cf13-b113-4b80-9c93-c3c8781aff85",
         "lever-spotify-eba7e621-6236-42ee-acad-aaa5df6929c3",
         "lever-spotify-ed409ff1-a241-4c2c-96ea-c988ca131671",
@@ -1683,6 +1701,7 @@
         "ashby-claylabs-7111f7da-3405-433a-8814-f2504c32210b",
         "ashby-claylabs-720908d9-52a7-406d-bf47-01eff8ae259e",
         "ashby-claylabs-72660287-4da2-4b23-8dcf-f5ce8a998e3b",
+        "ashby-claylabs-727bd3f3-4cca-4700-9ca3-de805382f108",
         "ashby-claylabs-72f50819-08e6-4bc8-8dd6-0bba695f268e",
         "ashby-claylabs-73f9d129-1ea8-43cd-b69a-e08015aa057f",
         "ashby-claylabs-76780902-2017-4fca-ae77-36e696391107",
@@ -3508,6 +3527,7 @@
         "ashby-perplexity-b00cbb00-f672-4909-a7be-bbd02c7d7b5f",
         "ashby-perplexity-b23d83e3-add8-48ea-b16e-65a956d1192c",
         "ashby-perplexity-b349ec0e-be02-47b0-8595-8de0dbb074c5",
+        "ashby-perplexity-b36dddf5-83e6-465a-8009-01c32e284c44",
         "ashby-perplexity-b404e73c-5aff-4151-a1a8-6593fb6ccabf",
         "ashby-perplexity-b4e14a27-4aa7-4913-91e8-ca88e6310e80",
         "ashby-perplexity-b539e100-4b8c-4701-a5a8-52b9a72f435e",
@@ -3603,6 +3623,7 @@
         "ashby-gamma-8a6c0ef2-f377-495a-a681-b2519ae0f2cb",
         "ashby-gamma-8dabb460-9542-4150-9076-098e1e7591b6",
         "ashby-gamma-93f3942d-75e5-4353-a3a7-992feab845ec",
+        "ashby-gamma-99c88705-0c99-4355-8b2e-11734a4f381c",
         "ashby-gamma-9c3f69f7-c14d-4c28-b9ef-0220c070330e",
         "ashby-gamma-a3ef1ab4-111e-4a9c-a367-59ae5ed06ca5",
         "ashby-gamma-a546c0a8-4c8b-471c-909c-9c7b34d1f64d",
@@ -5405,16 +5426,22 @@
         "gh-datadog-8416965",
         "gh-datadog-8417250",
         "gh-datadog-8417469",
+        "gh-datadog-8417709",
         "gh-datadog-8418089",
         "gh-datadog-8418996",
         "gh-datadog-8419878",
         "gh-datadog-8421876",
         "gh-datadog-8430192",
         "gh-datadog-8430647",
+        "gh-datadog-8432127",
         "gh-datadog-8434351",
+        "gh-datadog-8434672",
         "gh-datadog-8437666",
         "gh-datadog-8438412",
-        "gh-datadog-8441588"
+        "gh-datadog-8440361",
+        "gh-datadog-8441588",
+        "gh-datadog-8442831",
+        "gh-datadog-8443296"
       ]
     },
     "mongodb": {
@@ -6088,6 +6115,7 @@
         "gh-mongodb-8259884",
         "gh-mongodb-8260947",
         "gh-mongodb-8262052",
+        "gh-mongodb-8262059",
         "gh-mongodb-8262077",
         "gh-mongodb-8263092",
         "gh-mongodb-8263247",
@@ -6180,6 +6208,7 @@
         "gh-mongodb-8332696",
         "gh-mongodb-8333381",
         "gh-mongodb-8334108",
+        "gh-mongodb-8334817",
         "gh-mongodb-8335237",
         "gh-mongodb-8337010",
         "gh-mongodb-8337355",
@@ -6312,6 +6341,7 @@
         "gh-mongodb-8412160",
         "gh-mongodb-8412394",
         "gh-mongodb-8414057",
+        "gh-mongodb-8414087",
         "gh-mongodb-8414731",
         "gh-mongodb-8417337",
         "gh-mongodb-8418031",
@@ -6334,7 +6364,10 @@
         "gh-mongodb-8435738",
         "gh-mongodb-8435741",
         "gh-mongodb-8438101",
-        "gh-mongodb-8439758"
+        "gh-mongodb-8438421",
+        "gh-mongodb-8439002",
+        "gh-mongodb-8439758",
+        "gh-mongodb-8443388"
       ]
     },
     "braze": {
@@ -7051,6 +7084,10 @@
         "gh-braze-8393209",
         "gh-braze-8394001",
         "gh-braze-8395804",
+        "gh-braze-8395871",
+        "gh-braze-8396120",
+        "gh-braze-8396121",
+        "gh-braze-8396123",
         "gh-braze-8397179",
         "gh-braze-8397315",
         "gh-braze-8397318",
@@ -7092,6 +7129,7 @@
         "gh-braze-8412084",
         "gh-braze-8412086",
         "gh-braze-8412097",
+        "gh-braze-8412168",
         "gh-braze-8412509",
         "gh-braze-8412513",
         "gh-braze-8412517",
@@ -7116,6 +7154,8 @@
         "gh-braze-8431448",
         "gh-braze-8435144",
         "gh-braze-8435158",
+        "gh-braze-8438237",
+        "gh-braze-8439061",
         "gh-braze-8439169",
         "gh-braze-8439172",
         "gh-braze-8439176",
@@ -7125,7 +7165,15 @@
         "gh-braze-8439189",
         "gh-braze-8439193",
         "gh-braze-8439197",
-        "gh-braze-8439198"
+        "gh-braze-8439198",
+        "gh-braze-8442279",
+        "gh-braze-8442312",
+        "gh-braze-8442313",
+        "gh-braze-8442314",
+        "gh-braze-8442329",
+        "gh-braze-8443867",
+        "gh-braze-8443869",
+        "gh-braze-8443872"
       ]
     },
     "classpass": {
@@ -7615,8 +7663,10 @@
         "gh-appsflyer-8951220002",
         "gh-appsflyer-8951255002",
         "gh-appsflyer-8957960002",
+        "gh-appsflyer-8959744002",
         "gh-appsflyer-8964692002",
-        "gh-appsflyer-8968052002"
+        "gh-appsflyer-8968052002",
+        "gh-appsflyer-8970450002"
       ]
     },
     "attentive": {
@@ -7707,7 +7757,9 @@
         "gh-attentive-4519064009",
         "gh-attentive-4519138009",
         "gh-attentive-4519731009",
-        "gh-attentive-4530209009"
+        "gh-attentive-4522881009",
+        "gh-attentive-4530209009",
+        "gh-attentive-4531646009"
       ]
     },
     "glossier": {
@@ -7835,6 +7887,7 @@
         "gh-yext-8262920",
         "gh-yext-8264517",
         "gh-yext-8267827",
+        "gh-yext-8268048",
         "gh-yext-8282372",
         "gh-yext-8282396",
         "gh-yext-8282426",
@@ -7958,6 +8011,7 @@
         "ashby-away-00b731f2-7d17-46ca-82e1-7b31f8441162",
         "ashby-away-05907a08-3e0f-413e-9e31-64b8f0b655df",
         "ashby-away-0b02e424-ffeb-4dc5-9020-72f495396965",
+        "ashby-away-0e132350-6df1-4502-a26e-6c2243bbe295",
         "ashby-away-0fac0a0e-616a-478c-88d9-0897d12a73a8",
         "ashby-away-1cff8cf3-395d-420f-b818-8c783eea3981",
         "ashby-away-1e21af8d-f92a-4c01-9608-25473be55af6",
@@ -8081,6 +8135,7 @@
         "gh-movableink-8365324",
         "gh-movableink-8366064",
         "gh-movableink-8393164",
+        "gh-movableink-8396583",
         "gh-movableink-8438213"
       ]
     },
@@ -8147,7 +8202,8 @@
         "gh-thefarmersdog-8950356002",
         "gh-thefarmersdog-8952166002",
         "gh-thefarmersdog-8957131002",
-        "gh-thefarmersdog-8969682002"
+        "gh-thefarmersdog-8969682002",
+        "gh-thefarmersdog-8970417002"
       ]
     },
     "kargo": {
@@ -8809,6 +8865,6 @@
       "fit_reason": "GTM Engineer role aligns with candidate's growth/GTM target titles; 3.5 years of revenue-driving marketing and operations experience exceeds the 2-year floor; consultative selling and use-case adoption map to lifecycle/expansion work demonstrated at Chick-fil-A; no cold calling or net-new hunting emphasis in job functions."
     }
   ],
-  "last_run": "2026-12-03T12:32:26.022399+00:00",
+  "last_run": "2026-12-04T08:07:54.958018+00:00",
   "pending_notifications": []
 }
