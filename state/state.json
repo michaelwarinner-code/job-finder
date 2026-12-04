@@ -1012,6 +1012,7 @@
         "gh-doordashusa-8441817",
         "gh-doordashusa-8441869",
         "gh-doordashusa-8443194",
+        "gh-doordashusa-8443206",
         "gh-doordashusa-8443530",
         "gh-doordashusa-8444860",
         "gh-doordashusa-8444929"
@@ -1376,6 +1377,7 @@
         "lever-spotify-0bbac931-32eb-4ceb-9477-41f1e8d8b01d",
         "lever-spotify-0d82639f-54c4-4e44-984e-4c9de7e8fffe",
         "lever-spotify-0eebb462-b5a2-4e3a-b830-d8ef7505b014",
+        "lever-spotify-10a095c0-ddab-4bf0-a785-95f490a016d8",
         "lever-spotify-142aa205-8ddb-4884-97ba-600d1eb19f4f",
         "lever-spotify-159e823e-5a29-4222-94bb-40e97f63cc93",
         "lever-spotify-1692fccc-29f4-4525-a683-b004c2ec62b9",
@@ -4330,6 +4332,7 @@
         "ashby-elevenlabs-a43b7e72-22e0-4d75-8f23-b477fb38eef6",
         "ashby-elevenlabs-a4ccd185-8576-4f69-aa8d-454f323cc024",
         "ashby-elevenlabs-a571b8e4-8176-4e31-aab6-2287ee810236",
+        "ashby-elevenlabs-a58cd00b-3bc3-4c2b-a1ee-cf6c36068a77",
         "ashby-elevenlabs-a5a999e3-17f6-4f1f-aef3-bab73518244a",
         "ashby-elevenlabs-a605e308-0d28-42b6-8cbb-03cc7799cecc",
         "ashby-elevenlabs-a7804250-c35d-4d32-bfab-2ec9694ea13a",
@@ -5424,6 +5427,7 @@
         "gh-datadog-8414502",
         "gh-datadog-8416577",
         "gh-datadog-8416965",
+        "gh-datadog-8417134",
         "gh-datadog-8417250",
         "gh-datadog-8417469",
         "gh-datadog-8417709",
@@ -5436,12 +5440,15 @@
         "gh-datadog-8432127",
         "gh-datadog-8434351",
         "gh-datadog-8434672",
+        "gh-datadog-8435670",
+        "gh-datadog-8437261",
         "gh-datadog-8437666",
         "gh-datadog-8438412",
         "gh-datadog-8440361",
         "gh-datadog-8441588",
         "gh-datadog-8442831",
-        "gh-datadog-8443296"
+        "gh-datadog-8443296",
+        "gh-datadog-8445859"
       ]
     },
     "mongodb": {
@@ -6361,13 +6368,15 @@
         "gh-mongodb-8432647",
         "gh-mongodb-8432658",
         "gh-mongodb-8433369",
+        "gh-mongodb-8433616",
         "gh-mongodb-8435738",
         "gh-mongodb-8435741",
         "gh-mongodb-8438101",
         "gh-mongodb-8438421",
         "gh-mongodb-8439002",
         "gh-mongodb-8439758",
-        "gh-mongodb-8443388"
+        "gh-mongodb-8443388",
+        "gh-mongodb-8446535"
       ]
     },
     "braze": {
@@ -7147,6 +7156,7 @@
         "gh-braze-8416595",
         "gh-braze-8416600",
         "gh-braze-8417915",
+        "gh-braze-8418910",
         "gh-braze-8430864",
         "gh-braze-8430867",
         "gh-braze-8430876",
@@ -7759,7 +7769,8 @@
         "gh-attentive-4519731009",
         "gh-attentive-4522881009",
         "gh-attentive-4530209009",
-        "gh-attentive-4531646009"
+        "gh-attentive-4531646009",
+        "gh-attentive-4533374009"
       ]
     },
     "glossier": {
@@ -8865,6 +8876,6 @@
       "fit_reason": "GTM Engineer role aligns with candidate's growth/GTM target titles; 3.5 years of revenue-driving marketing and operations experience exceeds the 2-year floor; consultative selling and use-case adoption map to lifecycle/expansion work demonstrated at Chick-fil-A; no cold calling or net-new hunting emphasis in job functions."
     }
   ],
-  "last_run": "2026-12-04T08:07:54.958018+00:00",
+  "last_run": "2026-12-04T16:56:22.014459+00:00",
   "pending_notifications": []
 }
