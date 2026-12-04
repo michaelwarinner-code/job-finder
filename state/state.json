@@ -1014,8 +1014,12 @@
         "gh-doordashusa-8443194",
         "gh-doordashusa-8443206",
         "gh-doordashusa-8443530",
+        "gh-doordashusa-8443544",
         "gh-doordashusa-8444860",
-        "gh-doordashusa-8444929"
+        "gh-doordashusa-8444929",
+        "gh-doordashusa-8447177",
+        "gh-doordashusa-8447195",
+        "gh-doordashusa-8447752"
       ]
     },
     "hubspot": {
@@ -1413,6 +1417,7 @@
         "lever-spotify-2c51f265-b95b-4b47-b467-e0fdc7744b5c",
         "lever-spotify-2d67c471-9015-41c0-a041-b982ec4a14fd",
         "lever-spotify-2e14b737-4949-464f-85fe-424b15bc9b32",
+        "lever-spotify-2fa4af32-a782-4a77-b510-206ccf12f8b1",
         "lever-spotify-308d127c-e765-4895-9264-3765ddbfc620",
         "lever-spotify-318f73b5-6a78-49c7-b625-ecb1481042b9",
         "lever-spotify-331d11c6-6056-45b4-8bd6-d289978b1919",
@@ -1437,6 +1442,7 @@
         "lever-spotify-43e0d904-84f7-4cfa-a293-579fb9ac271f",
         "lever-spotify-46c223d0-7b9c-4bff-9035-c0c6cc67bbdf",
         "lever-spotify-47aeb6ee-f8c9-4f1e-9197-25c4c5676e5d",
+        "lever-spotify-47c5651e-c37c-4bcd-bee5-2a1e701b0c94",
         "lever-spotify-47d4eabf-8d5a-4dab-ac72-de7b5b56841c",
         "lever-spotify-481e84f8-9048-4da3-9ad4-e2fba06e005f",
         "lever-spotify-4852ad53-b028-4161-b53b-24c62759257f",
@@ -1536,6 +1542,7 @@
         "lever-spotify-a4c49acb-a095-4452-ad9e-69e4b778c256",
         "lever-spotify-a57db22d-dc0d-4f36-9a2e-34acdf1ec046",
         "lever-spotify-a6f8c9a6-821e-45d9-85c8-e5783ec03eaf",
+        "lever-spotify-a7434f24-4a92-4771-9a5e-82d3f73da02f",
         "lever-spotify-a8606ee6-84b9-4677-af2f-b57f1e71fd91",
         "lever-spotify-a88002db-cb15-49f4-a0e7-efc5c79c347b",
         "lever-spotify-a8d3838e-01d8-457e-b21c-a5468c10a116",
@@ -1575,6 +1582,7 @@
         "lever-spotify-c526c8de-7101-4ae0-b3f2-62d48d575819",
         "lever-spotify-c5c82f59-504f-47f4-961e-a2d50a248357",
         "lever-spotify-c643c970-a0e5-429b-bedf-48286bace11e",
+        "lever-spotify-c71bde83-3569-4602-95ef-8bd438f24e56",
         "lever-spotify-c73be71c-1a63-4906-9925-95f2115d1f1d",
         "lever-spotify-c9058823-0996-43b3-ba78-9630621f93a0",
         "lever-spotify-cab9bb55-7855-45ab-b62f-b40ac2b2cc77",
@@ -1610,6 +1618,7 @@
         "lever-spotify-e2c7bbb8-f873-42c7-811f-0bd45bf452ae",
         "lever-spotify-e74bfb24-55de-4d93-b228-ae38b8fdfbea",
         "lever-spotify-e7b01c1e-4246-4f31-83ea-9219c8b22c83",
+        "lever-spotify-e7f1ad5a-0cde-4c1b-ba0b-b8fcbde00304",
         "lever-spotify-e7f6e680-bf86-4da6-8711-afe44b84fa41",
         "lever-spotify-e86c76f2-b652-4953-919c-77e56e742f29",
         "lever-spotify-e86f298c-7568-44c5-ba20-3568ce6d1068",
@@ -3489,6 +3498,7 @@
         "ashby-perplexity-883bd78f-c9cd-4ae5-afbf-b21f16f06a6f",
         "ashby-perplexity-886f4ab3-e691-45ed-b2db-069edf6f5413",
         "ashby-perplexity-89750227-f7fe-4e9f-bcdd-eada353163fd",
+        "ashby-perplexity-89c2706a-e39e-4731-9224-6646a753c77b",
         "ashby-perplexity-8a976851-9bef-4b07-8d36-567fa9540aef",
         "ashby-perplexity-8a99d9be-6955-4f28-8150-80c8ce72c523",
         "ashby-perplexity-8ede25ea-9212-4007-bb99-feae4d1a3014",
@@ -3969,6 +3979,7 @@
         "ashby-runway-ml-0f1c42db-8bbf-4e69-a17c-b6f45244605d",
         "ashby-runway-ml-0feb8680-6573-458b-b00d-98aea86a94f5",
         "ashby-runway-ml-1045dd51-cdaa-4d3f-9d25-bebce9f40a44",
+        "ashby-runway-ml-150c77d3-a81e-45fb-ac94-e3205d9dac5a",
         "ashby-runway-ml-15b2fbc9-a6a4-4c87-84bb-527f6616cf7d",
         "ashby-runway-ml-1c757b83-d669-4100-9ccd-5d50d7a68986",
         "ashby-runway-ml-1dba21b4-f123-442d-af97-d8060b7684c7",
@@ -3991,11 +4002,14 @@
         "ashby-runway-ml-51eb1ef0-032a-45d4-bcb6-8686cfcf53c2",
         "ashby-runway-ml-54ae5057-1bd1-4b14-9444-e01e3643f6cc",
         "ashby-runway-ml-54d1390a-0697-4102-88d2-68fa2da8bf0a",
+        "ashby-runway-ml-593c3af5-3366-4ad1-80f5-caa3337f9dc5",
         "ashby-runway-ml-5d5a91ae-b091-425c-96b5-2d4a88d0c796",
         "ashby-runway-ml-5e8d6c9b-0d30-4bb2-90a9-df7d937aa44e",
         "ashby-runway-ml-628c7415-5638-46e0-93c7-067522579e82",
         "ashby-runway-ml-636424a5-280e-474f-a68b-d55d190ef0aa",
         "ashby-runway-ml-67831df0-4dfb-4db2-b5ea-947506774e5a",
+        "ashby-runway-ml-683b7eaa-e054-4aa6-aed2-d6f126d97c85",
+        "ashby-runway-ml-6b2d884b-7072-4220-8007-7150bf5fb6eb",
         "ashby-runway-ml-6da9edec-0ad7-4871-b51f-cc2714688d91",
         "ashby-runway-ml-73383d3b-7692-4352-9ef6-6b2e55900a54",
         "ashby-runway-ml-81e63d2d-8e5a-44a0-9f3d-57aa0866319c",
@@ -4022,6 +4036,7 @@
         "ashby-runway-ml-b5d136bb-4143-400b-914a-0ae7377ad8ed",
         "ashby-runway-ml-ba4868ee-b712-42fd-b3bd-5492afd9bd45",
         "ashby-runway-ml-c082058b-7585-4cb9-8b20-c25f5f67ff76",
+        "ashby-runway-ml-c41fb655-4b4d-45bb-b2aa-7a0cb038c6f3",
         "ashby-runway-ml-c73b244e-1bca-4bc3-94a7-7deb11f30011",
         "ashby-runway-ml-d1e4312f-03c8-4362-adac-482fd5d757b6",
         "ashby-runway-ml-d761c781-5291-461e-aa7a-d25b3165663b",
@@ -4032,6 +4047,7 @@
         "ashby-runway-ml-e20a834c-9efa-4a0d-ab63-3c123d0c7d41",
         "ashby-runway-ml-e27165f8-f71d-4954-9912-8ce7488d6534",
         "ashby-runway-ml-e9cb4bde-bb05-402d-98a7-a7eb86747d2d",
+        "ashby-runway-ml-eab0115d-aa51-4ecc-987c-258f24ab5ae2",
         "ashby-runway-ml-edf266aa-771c-42f5-bb36-bcd159a41989",
         "ashby-runway-ml-ef93c82b-498d-4a33-b12c-3056337cff51",
         "ashby-runway-ml-f003ebc6-923d-44cc-b299-01a0d93c6859",
@@ -5435,6 +5451,7 @@
         "gh-datadog-8418996",
         "gh-datadog-8419878",
         "gh-datadog-8421876",
+        "gh-datadog-8429524",
         "gh-datadog-8430192",
         "gh-datadog-8430647",
         "gh-datadog-8432127",
@@ -5447,6 +5464,8 @@
         "gh-datadog-8440361",
         "gh-datadog-8441588",
         "gh-datadog-8442831",
+        "gh-datadog-8443242",
+        "gh-datadog-8443249",
         "gh-datadog-8443296",
         "gh-datadog-8445859"
       ]
@@ -6303,6 +6322,7 @@
         "gh-mongodb-8386492",
         "gh-mongodb-8386495",
         "gh-mongodb-8392313",
+        "gh-mongodb-8393141",
         "gh-mongodb-8393203",
         "gh-mongodb-8393584",
         "gh-mongodb-8394208",
@@ -6375,8 +6395,11 @@
         "gh-mongodb-8438421",
         "gh-mongodb-8439002",
         "gh-mongodb-8439758",
+        "gh-mongodb-8440363",
         "gh-mongodb-8443388",
-        "gh-mongodb-8446535"
+        "gh-mongodb-8446535",
+        "gh-mongodb-8447084",
+        "gh-mongodb-8447129"
       ]
     },
     "braze": {
@@ -7160,6 +7183,7 @@
         "gh-braze-8430864",
         "gh-braze-8430867",
         "gh-braze-8430876",
+        "gh-braze-8430899",
         "gh-braze-8430902",
         "gh-braze-8431448",
         "gh-braze-8435144",
@@ -7183,7 +7207,19 @@
         "gh-braze-8442329",
         "gh-braze-8443867",
         "gh-braze-8443869",
-        "gh-braze-8443872"
+        "gh-braze-8443872",
+        "gh-braze-8448358",
+        "gh-braze-8448363",
+        "gh-braze-8448364",
+        "gh-braze-8448373",
+        "gh-braze-8448377",
+        "gh-braze-8448381",
+        "gh-braze-8448386",
+        "gh-braze-8448390",
+        "gh-braze-8448396",
+        "gh-braze-8448404",
+        "gh-braze-8448408",
+        "gh-braze-8448410"
       ]
     },
     "classpass": {
@@ -7485,6 +7521,7 @@
         "gh-justworks-8236815",
         "gh-justworks-8236867",
         "gh-justworks-8236874",
+        "gh-justworks-8236879",
         "gh-justworks-8236883",
         "gh-justworks-8237024",
         "gh-justworks-8240391",
@@ -7764,6 +7801,7 @@
         "gh-attentive-4505506009",
         "gh-attentive-4507227009",
         "gh-attentive-4507440009",
+        "gh-attentive-4516928009",
         "gh-attentive-4519064009",
         "gh-attentive-4519138009",
         "gh-attentive-4519731009",
@@ -8008,7 +8046,8 @@
         "gh-mavenclinic-8957323002",
         "gh-mavenclinic-8959141002",
         "gh-mavenclinic-8961537002",
-        "gh-mavenclinic-8961614002"
+        "gh-mavenclinic-8961614002",
+        "gh-mavenclinic-8973329002"
       ]
     },
     "away": {
@@ -8874,8 +8913,28 @@
       "url": "https://jobs.ashbyhq.com/claylabs/d61ac668-999b-4a64-81d1-0d6a599cb3bc",
       "first_seen": "2026-12-03T12:32:26.022399+00:00",
       "fit_reason": "GTM Engineer role aligns with candidate's growth/GTM target titles; 3.5 years of revenue-driving marketing and operations experience exceeds the 2-year floor; consultative selling and use-case adoption map to lifecycle/expansion work demonstrated at Chick-fil-A; no cold calling or net-new hunting emphasis in job functions."
+    },
+    {
+      "id": "ashby-runway-ml-eab0115d-aa51-4ecc-987c-258f24ab5ae2",
+      "company_key": "runway",
+      "company_name": "Runway",
+      "title": "Scaled Success Account Manager",
+      "location": "Remote",
+      "url": "https://jobs.ashbyhq.com/runway-ml/eab0115d-aa51-4ecc-987c-258f24ab5ae2",
+      "first_seen": "2026-12-04T23:39:28.881196+00:00",
+      "fit_reason": "Scaled Success Account Manager is a growth-focused customer expansion role (adoption, retention, value realization, renewal) aligned with candidate's revenue-operations and lifecycle-marketing targets; 2+ years requirement is met by candidate's 3+ years at Chick-fil-A plus internships; core responsibilities (onboarding, activation, usage tracking, program execution, tool-building) map directly to demonstrated skills in campaign management, retention, data-driven optimization, and automation."
+    },
+    {
+      "id": "gh-attentive-4516928009",
+      "company_key": "attentive",
+      "company_name": "Attentive",
+      "title": "Analyst, GTM FP&A",
+      "location": "New York, NY (Hybrid)",
+      "url": "https://job-boards.greenhouse.io/attentive/jobs/4516928009",
+      "first_seen": "2026-12-04T23:39:28.881196+00:00",
+      "fit_reason": "Revenue operations / GTM FP&A role requiring 1-3+ years at high-growth tech; candidate has ~3.5 years of analytical, data-driven growth work with financial modeling (dashboards, forecasting, budget tracking) and cross-functional GTM execution\u2014a strong transferable fit despite lacking formal FP&A title."
     }
   ],
-  "last_run": "2026-12-04T16:56:22.014459+00:00",
+  "last_run": "2026-12-04T23:39:28.881196+00:00",
   "pending_notifications": []
 }
